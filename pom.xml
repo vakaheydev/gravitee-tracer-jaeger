@@ -29,7 +29,7 @@
 
     <groupId>io.gravitee.tracer</groupId>
     <artifactId>gravitee-tracer-jaeger</artifactId>
-    <version>3.0.1</version>
+    <version>3.0.1-vaka</version>
 
     <name>Gravitee.io - Tracing - Jaeger</name>
 
@@ -40,6 +40,8 @@
         <okio.version>3.4.0</okio.version>
         <awaitility.version>4.2.0</awaitility.version>
         <testcontainers.version>1.19.5</testcontainers.version>
+        <protobuf-java.version>3.25.5</protobuf-java.version>
+        <jackson-core.version>2.18.6</jackson-core.version>
 
         <maven-plugin-assembly.version>3.6.0</maven-plugin-assembly.version>
         <maven-plugin-javadoc.version>3.5.0</maven-plugin-javadoc.version>
@@ -50,6 +52,16 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>com.google.protobuf</groupId>
+                <artifactId>protobuf-java</artifactId>
+                <version>${protobuf-java.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.fasterxml.jackson.core</groupId>
+                <artifactId>jackson-core</artifactId>
+                <version>${jackson-core.version}</version>
+            </dependency>
             <!-- Import bom to properly inherit all dependencies -->
             <dependency>
                 <groupId>io.gravitee</groupId>
